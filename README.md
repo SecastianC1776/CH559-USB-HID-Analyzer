@@ -6,7 +6,7 @@ An ultra-compact (**17.5mm × 23mm**), double-sided embedded hardware bridge bui
   <img src="Front.png" alt="Front Image" width="500">
 </p>
 
-*Hardware manufacturing and PCBA assembly sponsored by **PCBWay**.*
+*Hardware manufacturing and PCBA assembly hopefully sponsored by **PCBWay**.*
 
 ---
 
