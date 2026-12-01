@@ -1,0 +1,11 @@
+Designator,Component,Value,Footprint,LCSC Part Number,Quantity
+U2,WCH CH559L Microcontroller,CH559L,LQFP-48,C150548,1
+U1,Winbond 128Mbit SPI Flash,W25Q128JVSIQ,SOIC-8,C97521,1
+U3,3.3V Voltage Regulator,XC6206P332MR,SOT-23,C5446,1
+X1,12MHz SMD Crystal Oscillator,12MHz,SMD-3225,C307331,1
+USB1,USB-A Male Plug,USB-AM-180,USB-A-SMD,C54110164,1
+USB3,USB-A Female Receptacle,USB-AF-90-WJ,USB-A-TH,C53207141,1
+C1 C5,Multilayer Ceramic Capacitor,10uF,0402,C15525,2
+C2 C6 C7 C8 C9,Multilayer Ceramic Capacitor,100nF,0402,C307331,5
+C3 C4,Multilayer Ceramic Capacitor,22pF,0402,C1555,2
+R1,Chip Resistor,10kOhm,0402,C25744,1
