@@ -1,4 +1,4 @@
-# CH559L Dual-Role USB HID Firewall & Protocol Analyzer
+# CH559L Dual-Role USB HID Protocol Analyzer
 
 An ultra-compact (**17.5mm × 23mm**), double-sided embedded hardware bridge built around the **WCH CH559L** microcontroller. It sits inline between a USB peripheral and a host computer to inspect, filter, and log raw 8-byte USB HID packets in real time with near-zero latency.
 
