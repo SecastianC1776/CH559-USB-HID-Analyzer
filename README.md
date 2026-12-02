@@ -17,7 +17,7 @@ An ultra-compact (**17.5mm × 23mm**), double-sided embedded hardware bridge bui
 * **Voltage Regulation:** XC6206P332MR (3.3V Low-Dropout Regulator)
 * **Clock Source:** External 12MHz SMD Crystal Oscillator (`3225` footprint)
 * **Form Factor:** 2-layer double-sided SMD PCB (`17.5mm × 23mm`) with inline USB-A Male and Female ports
-
+[BOM listed Below](#bill-of-materials)
 ---
 
 ## 🚀 Applications & Capabilities
@@ -46,3 +46,18 @@ To program the CH559L over USB without an external hardware programmer:
 1. Compile `firmware/main.c` using **SDCC** to generate the `.hex` binary.
 2. Briefly bridge **Pin 42 (`VDD33`)** to **Pin 31 (`P5.1 / UDP`)** while plugging the male USB-A connector into your computer to enter WCH Bootloader Mode.
 3. Flash the binary using **WCHISPTool** or the open-source **`ch55xtool`** CLI utility.
+
+## Bill Of Materials
+
+| Designator     | Component                    | Value        | Footprint | LCSC Part Number | Quantity |
+| :------------- | :--------------------------- | :----------- | :-------- | :--------------- | :------- |
+| U2             | WCH CH559L Microcontroller   | CH559L       | LQFP-48   | C150548          | 1        |
+| U1             | Winbond 128Mbit SPI Flash    | W25Q128JVSIQ | SOIC-8    | C97521           | 1        |
+| U3             | 3.3V Voltage Regulator       | XC6206P332MR | SOT-23    | C5446            | 1        |
+| X1             | 12MHz SMD Crystal Oscillator | 12MHz        | SMD-3225  | C307331          | 1        |
+| USB1           | USB-A Male Plug              | USB-AM-180   | USB-A-SMD | C54110164        | 1        |
+| USB3           | USB-A Female Receptacle      | USB-AF-90-WJ | USB-A-TH  | C53207141        | 1        |
+| C1 C5          | Multilayer Ceramic Capacitor | 10uF         | 0402      | C15525           | 2        |
+| C2 C6 C7 C8 C9 | Multilayer Ceramic Capacitor | 100nF        | 0402      | C307331          | 5        |
+| C3 C4          | Multilayer Ceramic Capacitor | 22pF         | 0402      | C1555            | 2        |
+| R1             | Chip Resistor                | 10kOhm       | 0402      | C25744           | 1        |
