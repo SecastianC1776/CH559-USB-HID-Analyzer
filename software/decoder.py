@@ -1,6 +1,6 @@
 import sys
 
-# Standard USB HID Keyboard ScanCode Matrix
+# If theres any text, decode:
 HID_SCANCODES = {
     0x04: 'a', 0x05: 'b', 0x06: 'c', 0x07: 'd', 0x08: 'e', 0x09: 'f', 0x0A: 'g',
     0x0B: 'h', 0x0C: 'i', 0x0D: 'j', 0x0E: 'k', 0x0F: 'l', 0x10: 'm', 0x11: 'n',
@@ -17,7 +17,7 @@ SHIFT_MAP = {
     '9': '(', '0': ')', '-': '_', '=': '+', '[': '{', ']': '}', '\\': '|',
     ';': ':', "'": '"', '`': '~', ',': '<', '.': '>', '/': '?'
 }
-
+#export text if found:
 def decode_raw_log(file_path):
     print(f"--- Parsing Raw HID Binary Log: {file_path} ---\n")
     
@@ -43,6 +43,7 @@ def decode_raw_log(file_path):
                             elif char in SHIFT_MAP:
                                 char = SHIFT_MAP[char]
                         sys.stdout.write(char)
+            #if nothing found
     except FileNotFoundError:
         print(f"Error: Could not find '{file_path}'.")
         return
