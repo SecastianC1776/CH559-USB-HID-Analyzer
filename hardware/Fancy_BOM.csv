@@ -1,0 +1,13 @@
+Part,Type,Quantity,Unit price (USD),Line total (USD),Link,Vendor,Funding,Notes,LCSC Part Number,Manufacture Part Number,Package,RoHS
+51 Series 8 Bit 56MHz LQFP-48(7x7) Microcontrollers RoHS,Part,6,1.8732,11.24,https://www.lcsc.com/product-detail/C150548.html,WCH,Grant,,C150548,CH559L,LQFP-48(7x7),YES
+128Mbit 2.7V~3.6V 133MHz SPI SOIC-8-208mil Memory RoHS,Part,5,2.6074,13.04,https://www.lcsc.com/product-detail/C97521.html,Winbond,Grant,,C97521,W25Q128JVSIQ,SOIC-8-208mil,YES
+"3.3V Positive Fixed SOT-23-3L Voltage Regulators - Linear, Low Drop Out (LDO) Regulators RoHS",Part,10,0.1326,1.33,https://www.lcsc.com/product-detail/C5446.html,TOREX,Grant,,C5446,XC6206P332MR-G,SOT-23-3L,YES
+100nF ±10% 50V Ceramic Capacitor X7R 0402,Part,100,0.0087,0.87,https://www.lcsc.com/product-detail/C307331.html,Samsung Electro-Mechanics,Grant,,C307331,CL05B104KB54PNC,0402,YES
+"SMD USB, DVI, HDMI Connector Adapters",Part,10,0.1097,1.10,https://www.lcsc.com/product-detail/C54110164.html,XYECONN,Grant,,C54110164,USB AM 180-WT,SMD,YES
+10uF ±20% 6.3V Ceramic Capacitor X5R 0402,Part,100,0.0193,1.93,https://www.lcsc.com/product-detail/C15525.html,Samsung Electro-Mechanics,Grant,,C15525,CL05A106MQ5NUNC,0402,YES
+22pF ±5% 50V Ceramic Capacitor C0G 0402,Part,100,0.002,0.20,https://www.lcsc.com/product-detail/C1555.html,FH,Grant,,C1555,0402CG220J500NT,0402,YES
+10kΩ ±1% 62.5mW 0402 Thick Film Resistor,Part,100,0.001,0.10,https://www.lcsc.com/product-detail/C25744.html,UNI-ROYAL,Grant,,C25744,0402WGF1002TCE,0402,YES
+"USB 2.0 Through Hole USB, DVI, HDMI Connector Adapters RoHS",Part,10,0.0782,0.78,https://www.lcsc.com/product-detail/C53207141.html,BXCONN,Grant,,C53207141,USB-AF-90-WJ,Through Hole,YES
+Crystal 12MHz ±10ppm 20pF SMD3225-4P,Part,10,0.0943,0.94,https://www.lcsc.com/product-detail/C9002.html,YXC Crystal Oscillators,Grant,,C9002,X322512MSB4SI,SMD3225-4P,YES
+Shipping(Cheapest),Shipping,1,11.04,11.04,https://www.lcsc.com/personalCenter/order/detail?id=96041F836F3D005F697F7DD8DB2F8F38,Global Direct Standard Line,Grant,,,,,
+Total,,,,42.57,,,,,,,,
