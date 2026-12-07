@@ -1,6 +1,6 @@
 # CH559L Dual-Role USB HID Protocol Analyzer
 
-An ultra-compact (**17.5mm × 23mm**), double-sided embedded hardware bridge built around the **WCH CH559L** microcontroller. It sits inline between a USB peripheral and a host computer to inspect, filter, and log raw 8-byte USB HID packets in real time with near-zero latency.
+An ultra-compact (**17.5mm × 23mm**), double-sided embedded hardware bridge built around the **WCH CH559L** microcontroller. It sits inline between a USB peripheral and a host computer to inspect, filter, and read raw 8-byte USB HID packets in real time with near-zero latency.
 
 <p align="center">
   <img src="Front.png" alt="Front Image" width="500">
@@ -26,9 +26,9 @@ Depending on the firmware flashed onto the microcontroller, this hardware suppor
 
 * **BadUSB Hardware Firewall:** Measures keystroke intervals in milliseconds to detect superhuman typing speeds and sever unauthorized payloads before they reach the host OS.
 * **USB Interface Blocker:** Inspects USB device descriptors during enumeration to prevent composite devices (like fake mice or flash drives) from registering hidden keyboard interfaces.
-* **HID Packet Debugger:** Captures raw 8-byte HID reports over SPI to onboard flash memory for real-time peripheral debugging.
+* **HID Packet Debugger:** Can serve to read raw 8-byte HID reports over SPI to onboard flash memory for peripheral debugging.
 * **Universal Key Remapper:** Translates scancodes and executes hardware-level macros on any standard keyboard without requiring host software.
-* **Mass Storage Extraction Mode:** Triggering a hardcoded key combination dynamically re-enumerates the CH559L as a standard USB Mass Storage drive (`log.bin`) for offline inspection.
+* **Mass Storage Extraction Mode:** Triggering a key combination re-enumerates the CH559L as a standard USB drive (`LOGS.bin`) for inspection.
 
 ---
 
@@ -36,7 +36,7 @@ Depending on the firmware flashed onto the microcontroller, this hardware suppor
 
 * **`/hardware`** — Production Gerber files, Bill of Materials (BOM), Pick-and-Place (CPL) coordinates, and EasyEDA layout renders.
 * **`/firmware`** — Embedded C source code for the CH559L dual-USB pass-through loop and SPI flash driver (compiled via `SDCC`).
-* **`/software`** — Offline Python utility (`decoder.py`) to convert raw hexadecimal USB HID scan-code logs into human-readable text.
+* **`/software`** — Offline Python utility (`decoder.py`) to serve as a offline USB packet translator that lets you turn your debug code into readable text.
 
 ---
 
