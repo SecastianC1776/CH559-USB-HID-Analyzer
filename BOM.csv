@@ -9,9 +9,13 @@ Part,Type,Quantity,Unit price (USD),Line total (USD),Link,Vendor,Funding,Notes,L
 10kΩ ±1% 62.5mW 0402 Thick Film Resistor,Part,100,0.001,0.10,https://www.lcsc.com/product-detail/C25744.html,UNI-ROYAL,Grant,,C25744,0402WGF1002TCE,0402,YES
 "USB 2.0 Through Hole USB, DVI, HDMI Connector Adapters RoHS",Part,10,0.0782,0.78,https://www.lcsc.com/product-detail/C53207141.html,BXCONN,Grant,,C53207141,USB-AF-90-WJ,Through Hole,YES
 Crystal 12MHz ±10ppm 20pF SMD3225-4P,Part,10,0.0943,0.94,https://www.lcsc.com/product-detail/C9002.html,YXC Crystal Oscillators,Grant,,C9002,X322512MSB4SI,SMD3225-4P,YES
-LCSC Shipping(Cheapest),Shipping,1,11.04,11.04,https://www.lcsc.com/personalCenter/order/detail?id=96041F836F3D005F697F7DD8DB2F8F38,Global Direct Standard Line,Grant,,,,,
-Custom PCB,PCB,1,5.00,5.00,https://www.pcbway.com/project/shareproject/W1276672AS1K3_USB_Device_327e9934.html,PCBWay,Grant,,,W1276672AS1K3,,YES?
-Stencil,PCB,1,10.00,10.00,,PCBWay,Grant,,,S-1K5W1276672A,,YES
-PCBWay Shipping(Cheapest)),Shipping,1,12.08,12.08,,Global Direct Shipping,Grant,,,,,
-Solder Paste,PCB,1,9.99,9.99,https://www.amazon.com/gp/product/B0BH4HRWGX/,Amazon,Grant,,,B0BH4HRWGX,,
-Total,,,,79.64,,,,,,,,
+LCSC Shipping(Cheapest),Shipping,1,11.04,11.04,https://www.lcsc.com/personalCenter/order/detail?id=96041F836F3D005F697F7DD8DB2F8F38,Global Direct Standard Line,Grant,,,,,YES
+Custom PCB,PCB,1,5.00,5.00,https://www.pcbway.com/project/shareproject/W1276672AS1K3_USB_Device_327e9934.html,PCBWay,Grant,,,W1276672AS1K3,,YES
+PCB Stencil,PCB,1,10.00,10.00,https://www.pcbway.com/project/shareproject/W1276672AS1K3_USB_Device_327e9934.html,PCBWay,Grant,,,S-1K5W1276672A,,YES
+PCBWay Shipping(Cheapest)),Shipping,1,12.08,12.08,,Global Direct Shipping,Grant,,,,,YES
+Solder Paste,PCB,1,9.99,9.99,https://www.amazon.com/gp/product/B0BH4HRWGX/,Amazon,Grant,,,B0BH4HRWGX,,YES
+Component Precision Tweezers,PCB,1,4.98,4.98,https://www.amazon.com/gp/product/B0D1V6R9QH/,Amazon,Grant,,,B0D1V6R9QH,,YES
+PCB Rework Plate,PCB,1,18.29,18.29,https://www.amazon.com/gp/product/B0DKJS4787,Amazon,Grant,,,B0DKJS4787,,YES
+Flux,Part,1,6.99,6.99,https://www.amazon.com/gp/product/B0CN29BZKV,Amazon,Grant,,,B0CN29BZKV,,YES
+Taxes,Tax or fee,1,5.40,5.40,,Amazon,Grant,,,,,YES
+Total,,,,115.30,,,,,,,,
