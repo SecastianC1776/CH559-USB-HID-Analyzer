@@ -18,6 +18,9 @@ An ultra-compact (**17.5mm × 23mm**), double-sided embedded hardware bridge bui
 * **Clock Source:** External 12MHz SMD Crystal Oscillator (`3225` footprint)
 * **Form Factor:** 2-layer double-sided SMD PCB (`17.5mm × 23mm`) with inline USB-A Male and Female ports
 [BOM listed Below](#bill-of-materials)
+
+[Onshape Link](https://cad.onshape.com/documents/d1166807735d0d387282cb8e/w/7319ee4e843c0266461edbd7/e/d6c27e67c84943c961034780)
+
 ---
 
 ## 🚀 Applications & Capabilities
